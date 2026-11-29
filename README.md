@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>27,826</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-28</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>28,822</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-29 00:18 UTC</sub>
+<sub>Snapshot 2026-11-29 04:19 UTC</sub>
 
 </div>
 
@@ -50,11 +50,16 @@ Looking for your first job or starting your career? This list is a fresh slice o
 
 ## Open jobs
 
-**27,826 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 00:18 UTC.** Apply links go to the employer's career page or hiring system.
+**28,822 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 04:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Assistant Manager Trainee (7044 - Geiger Heights/Medical Lake) | Domino's | Spokane, WA, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164136414) |
+| Entry Level Manager (08723) | Domino's | Brentwood, TN, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164156488) |
+| Work From Home - Benefits Team Supervisor Trainee | Aogarciaagency | Laurel, Delaware |  | 2026-11-28 | [Apply](https://jobs.lever.co/aogarciaagency/53382dff-1384-4a87-91b7-7d84f80a5343) |
+| Work From Home - Benefits Team Supervisor Trainee | Aogarciaagency | Raleigh, North Carolina |  | 2026-11-28 | [Apply](https://jobs.lever.co/aogarciaagency/30161364-0511-4842-bee7-e56c367eb895) |
+| Remote - Client Relations Manager Trainee | Aogarciaagency | St. Petersburg, Florida |  | 2026-11-28 | [Apply](https://jobs.lever.co/aogarciaagency/c5c88ba0-4301-4940-965e-af045fc1fa49) |
 | Junior Sous Chef | RelaisChateaux | Baltimore, MD, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/RelaisChateaux/744000164135149) |
 | Junior Sous Chef | RelaisChateaux | Baltimore, MD, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/RelaisChateaux/744000164135309) |
 | Data Entry Clerk | Jobs for Humanity | Huntsville, AL, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/JobsForHumanity/744000164134752) |
@@ -65,8 +70,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Growth & Marketing Intern / New-Grad | clera | San Francisco |  | 2026-11-28 | [Apply](https://jobs.ashbyhq.com/Clera/ba036b8b-143b-4d14-9340-574a7d21fe75) |
 | Coach/Ops Mgr Trainee | Walmart | (USA) MS WEST POINT 00115 WM SUPERCENTER |  | 2026-11-28 | [Apply](https://walmart.wd504.myworkdayjobs.com/en-US/WalmartExternal/job/USA-MS-WEST-POINT-00115-WM-SUPERCENTER/Coach-Ops-Mgr-Trainee_R-2721894) |
 | Entry-Level House Cleaner / Weekdays - $21.50 - $27/hr | Alpine Maids | Denver, CO |  | 2026-11-28 | [Apply](https://alpine-maids.breezy.hr/p/ab7add7bebdf-entry-level-house-cleaner-weekdays-21-50-27-hr) |
-| Entry Level Manager (09365) | Domino's | Austin, TX, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164099374) |
-| Entry Level Manager (05494) | Domino's | Columbia, TN, US |  | 2026-11-28 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164112842) |
 | Manager Trainee | towerloan | Poplar Bluff MO |  | 2026-11-28 | [Apply](https://towerloan.wd12.myworkdayjobs.com/en-US/tower_loan_careers/job/Poplar-Bluff-MO/Manager-Trainee_JR2457) |
 | Dental Assistant - Entry Level | aspendental | Gresham, Oregon |  | 2026-11-28 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/careers_aspen_dental/job/Gresham-Oregon/Dental-Assistant---Entry-Level_R2026-014617) |
 | Shift Supervisor Trainee | CVS Health | AL - Hoover |  | 2026-11-28 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/AL---Hoover/Shift-Supervisor-Trainee_R1115908-1) |
@@ -92,6 +95,9 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Manager Trainee | jbhunt | York, PA - Susquehanna |  | 2026-11-27 | [Apply](https://jbhunt.wd501.myworkdayjobs.com/en-US/careers/job/York-PA---Susquehanna/Manager-Trainee_00653856) |
 | Business and Process Analyst (New or Recent Graduate Opportunity) - Immediate S... | bmo | Chicago, IL, USA |  | 2026-11-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity-----Immediate-Start-Date_R260031118) |
 | Environmental Science Intern | GHD | DALLAS, TX, United States |  | 2026-11-26 | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29579) |
+| Remote Data Entry Clerk - Part Time | usasurveyjob | Jackson, Mississippi |  | 2026-11-26 | [Apply](https://jobs.lever.co/usasurveyjob/daf629ec-def9-4101-9b32-a30584f9984b) |
+| Remote Data Entry Clerk - Part Time | usasurveyjob | Manchester, New Hampshire |  | 2026-11-26 | [Apply](https://jobs.lever.co/usasurveyjob/d8fed148-39a8-4a0f-ae60-f88163aed47c) |
+| Remote Data Entry Clerk - Part Time | usasurveyjob | Sunnyvale, California |  | 2026-11-26 | [Apply](https://jobs.lever.co/usasurveyjob/b79c2842-c3f9-489d-991f-66e261f3dbde) |
 | AI Graduate (On-Site) | CameraMatics | Austin, United States |  | 2026-11-26 | [Apply](https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site) |
 | Graduate Civil/Geotechnical Engineer | slrconsulting | 4 Locations |  | 2026-11-26 | [Apply](https://slrconsulting.wd103.myworkdayjobs.com/en-US/slrcareers/job/Denver-Colorado-USA/Graduate-Civil-Geotechnical-Engineer_JR102839) |
 | GTS - Junior FSE - Control Systems | bakerhughes | AR-NEUQUEN-BENU MUSA 1154 |  | 2026-11-26 | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/en-US/bakerhughes/job/AR-NEUQUEN-BENU-MUSA-1154/GTS---Junior-FSE---Control-Systems_R172960) |
@@ -158,6 +164,8 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | News Intern - Spring 2027 | Sinclair | Johnstown, PA, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17686) |
 | Weather Intern | Sinclair | Charleston, SC, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17614) |
 | Web Marketing Intern - Digital Experience Analytics | Texas Instruments | Dallas, TX, United States |  | 2026-11-25 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020507) |
+| Restoration Technician Apprentice | Power Dry | TAMPA BAY, Tampa, FL, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=07c0f8ad-6012-4b76-ada2-bf60caa52e3f&ccId=19000101_000001&jobId=576065&lang=en_US&source=CC2) |
+| 2027 Summer Internship - Frontline Marketing Intern | duetti | New York, NY |  | 2026-11-25 | [Apply](https://jobs.lever.co/duetti/aa8990f5-37e5-4ccf-bbfa-e18427c881b8) |
 | Environmental Scientist - Entry Level | Handex Consulting & Remediation | Jackson, NJ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690090) |
 | Internship | Children's Hope Alliance | Statesville, NC |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4287487) |
 | Systems Administrator Intern | Quality Vision International Inc. | Rochester, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694546) |
@@ -197,14 +205,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Summer 2027 State & Local Tax Intern | bakertilly | 3 Locations |  | 2026-11-25 | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/btcareers/job/USA-CA-Santa-Clara/Summer-2027-State---Local-Tax-Internship_JR109176) |
 | Internship - Industrial/Mechanical Engineer (Co-op) | asml | Wilton, CT, USA |  | 2026-11-25 | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Industrial-Mechanical-Engineer--Co-op-_J-00359203) |
 | Internship-People Operations | asml | Chandler, AZ, USA |  | 2026-11-25 | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Chandler-AZ-USA/Internship-People-Operations_J-00357538) |
-| Discovery Chemistry Undergraduate Internship | bristolmyerssquibb | Princeton - NJ - US |  | 2026-11-25 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Discovery-Chemistry-Undergraduate-Internship_R1608941) |
-| Purification Automation Intern | bristolmyerssquibb | Princeton - NJ - US |  | 2026-11-25 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Purification-Automation-Intern_R1608943) |
-| Summer Intern, Translational Medicine & Clinical Pharmacology – Pharmacometrics | bristolmyerssquibb | 2 Locations |  | 2026-11-25 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608944) |
-| New Graduate RN Residency, Cardiac/ Medical IMCU, Nights (March 2027) | bmc | Boston |  | 2026-11-25 | [Apply](https://bmc.wd1.myworkdayjobs.com/en-US/bmc/job/Boston/New-Graduate-RN-Residency--Cardiac--Medical-IMCU--Nights--March-2027-_51754) |
-| New Graduate RN Residency, Cardiac/ Medical IMCU, Nights (March 2027) | bmc | Boston |  | 2026-11-25 | [Apply](https://bmc.wd1.myworkdayjobs.com/en-US/bmc/job/Boston/New-Graduate-RN-Residency--Cardiac--Medical-IMCU--Nights--March-2027-_51753) |
-| Security Engineer I (Intern) - United States | cisco | RTP, North Carolina, US |  | 2026-11-25 | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Security-Engineer-I--Intern----United-States_2025885) |
-| Additive Machine Programmer I (Early Career) | blueorigin | Greater Seattle Area |  | 2026-11-25 | [Apply](https://blueorigin.wd5.myworkdayjobs.com/en-US/blueorigin/job/Greater-Seattle-Area/Additive-Machine-Programmer-I--Early-Career-_R74547) |
-| Entry Level or Associate Facilities Plant Maintenance Specialist | boeing | 2 Locations |  | 2026-11-25 | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/external_careers/job/USA---Kirtland-AFB-NM/Entry-Level-or-Associate-Facilities-Plant-Maintenance-Specialist_JR2026529370-1) |
 <!-- JOBS_TABLE_END -->
 
 <details>
