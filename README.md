@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>27,434</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>27,402</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-29</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-29 12:18 UTC</sub>
+<sub>Snapshot 2026-11-29 16:19 UTC</sub>
 
 </div>
 
@@ -50,7 +50,7 @@ Looking for your first job or starting your career? This list is a fresh slice o
 
 ## Open jobs
 
-**27,434 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 12:18 UTC.** Apply links go to the employer's career page or hiring system.
+**27,402 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-29 16:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
@@ -70,9 +70,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Manager Trainee | towerloan | Poplar Bluff MO |  | 2026-11-28 | [Apply](https://towerloan.wd12.myworkdayjobs.com/en-US/tower_loan_careers/job/Poplar-Bluff-MO/Manager-Trainee_JR2457) |
 | Dental Assistant - Entry Level | aspendental | Gresham, Oregon |  | 2026-11-28 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/careers_aspen_dental/job/Gresham-Oregon/Dental-Assistant---Entry-Level_R2026-014617) |
 | Shift Supervisor Trainee | CVS Health | AL - Hoover |  | 2026-11-28 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/AL---Hoover/Shift-Supervisor-Trainee_R1115908-1) |
-| Intern, Product Marketing | BetaNXT | New York, NY, US |  | 2026-11-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&ccId=19000101_000001&jobId=624276&lang=en_US&source=CC2) |
-| Intern, Product Management | BetaNXT | New York, NY, US |  | 2026-11-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&ccId=19000101_000001&jobId=624275&lang=en_US&source=CC2) |
-| Intern, Product Engineering | BetaNXT | Cary, NC, US |  | 2026-11-27 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&ccId=19000101_000001&jobId=624274&lang=en_US&source=CC2) |
 | Warehouse Operator Trainee | Riverence Holdings LLC | BUHL, ID |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695762) |
 | Entry Level Event Coordinator | AlphabeInsightInc | Atlanta, GA, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164091779) |
 | Entry Level Marketing Coordinator | AlphabeInsightInc | Houston, TX, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164091184) |
@@ -139,10 +136,10 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Management Trainee - Naperville | JC Licht | Naperville, IL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693436) |
 | IT Intern | Central Farm Service | Truman, MN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695051) |
 | Industrial Engineer Intern | Phoenix Manufacturing, Inc. | Phoenix, AZ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693633) |
-| Data Analyst Internship | ConnectPrep | Washington, District of Columbia, US |  | 2026-11-25 | [Apply](https://apply.workable.com/j/9F465A2E1A) |
 | Graphic Designer - Intern | United States Bowling Congress | Arlington, TX, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/bowl/job/oYExkfwd) |
 | Sales Representative- Entry Level | Bisco Industries | Wallingford, CT, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/biscoindustries/job/oEf9Bfwn) |
 | Counselor Trainee/Counselor | BAART Programs | Baltimore, MD, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/baart-programs/job/otU8AfwP) |
+| Entry Level Sales Representative | Butler Machinery Company | Chadron, NE, US |  | 2026-11-25 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=32fc7bc7-04a1-44c6-9995-3698d2c65cc6&ccId=19000101_000001&jobId=591018&lang=en_US&source=CC2) |
 | Junior Operations Research Analyst | AVER | Vienna, VA, United States |  | 2026-11-25 | [Apply](https://jobs.jobvite.com/avercareers/job/oDe9Bfwl) |
 | Junior Digital Graphic Designer | Maxxima | Hauppauge, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694207) |
 | Mechanical Engineering Intern - Buildings (Summer 2027) | Stantec | Seattle, WA, United States |  | 2026-11-25 | [Apply](https://hdhl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/1009026) |
@@ -171,14 +168,9 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Environmental Scientist - Entry Level | Handex Consulting & Remediation | Jackson, NJ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690090) |
 | Internship | Children's Hope Alliance | Statesville, NC |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4287487) |
 | Systems Administrator Intern | Quality Vision International Inc. | Rochester, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694546) |
-| Software Engineering Summer Intern | Best Egg | Wilmington, DE |  | 2026-11-25 | [Apply](https://jobs.lever.co/BestEgg/c29a9c21-d939-4a5a-82fd-4b1440d71392) |
-| Recovery Operations & Project Coordination Summer Intern | Best Egg | Wilmington, DE | $24/hr | 2026-11-25 | [Apply](https://jobs.lever.co/BestEgg/4fed5e43-6d54-474d-8786-f1030937c58e) |
-| Controls Summer Internship | Best Egg | Wilmington, DE | $24/hr | 2026-11-25 | [Apply](https://jobs.lever.co/BestEgg/553c146f-2954-40aa-aabe-c8c8befe90d0) |
 | Product Marketing MBA Intern (Contract) | heygen | Los Angeles, San Francisco |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/heygen/jobs/5309913007) |
 | Junior Copywriter | veterinaryemergencygroupst | VEG Headquarters, White Plains, NY |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6264656004?gh_jid=6264656004) |
 | Quality Intern | VeoliaEnvironnementSA | Minnetonka, MN, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163761609) |
-| Internship – Technical Product Management | QuEra Computing, Inc. | Boston, MA, USA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
-| Internship – Data Management | QuEra Computing, Inc. | Boston, MA, USA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
 | Summer 2027 Positioning Systems Internship | pacificfusion | San Leandro, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4522155009) |
 | Sales Trainee | RedBull | Louisville, KY, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163759609) |
 | Software Engineering Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272) |
@@ -205,6 +197,14 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | TP ICAP 2027 Global Broking Summer Internship | tp | New York |  | 2026-11-25 | [Apply](https://tp.wd107.myworkdayjobs.com/en-US/tp-icap/job/New-York/TP-ICAP-2027-Global-Broking-Summer-Internship_R6091) |
 | UC&M Mechanic 1/C, 2/C Acceptable Apprentice | iberdrola | United States Of America, New York, Geneva |  | 2026-11-25 | [Apply](https://iberdrola.wd3.myworkdayjobs.com/en-US/iberdrola/job/United-States-Of-America-New-York-Geneva/UC-M-Mechanic-1-C--2-C-Acceptable-Apprentice_R-35575) |
 | Summer Intern - Controls Engineering | allegion | Indianapolis, IN - Tobey Dr |  | 2026-11-25 | [Apply](https://allegion.wd5.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN---Tobey-Dr/Summer-Intern---Controls-Engineering_JR38425-1) |
+| Cyber Internship | avav | Sunrise, FL |  | 2026-11-25 | [Apply](https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Sunrise-FL/Cyber-Internship_9430) |
+| 2027 RF/Antenna Undergrad Intern | aero | El Segundo, CA |  | 2026-11-25 | [Apply](https://aero.wd5.myworkdayjobs.com/en-US/external/job/El-Segundo-CA/XMLNAME-2027-RF-Antenna-Undergrad-Intern_R017114) |
+| Summer 2027 State & Local Tax Intern | bakertilly | 3 Locations |  | 2026-11-25 | [Apply](https://bakertilly.wd5.myworkdayjobs.com/en-US/btcareers/job/USA-CA-Santa-Clara/Summer-2027-State---Local-Tax-Internship_JR109176) |
+| Internship - Industrial/Mechanical Engineer (Co-op) | asml | Wilton, CT, USA |  | 2026-11-25 | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Wilton-CT-USA/Internship---Industrial-Mechanical-Engineer--Co-op-_J-00359203) |
+| Internship-People Operations | asml | Chandler, AZ, USA |  | 2026-11-25 | [Apply](https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/Chandler-AZ-USA/Internship-People-Operations_J-00357538) |
+| Discovery Chemistry Undergraduate Internship | bristolmyerssquibb | Princeton - NJ - US |  | 2026-11-25 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Discovery-Chemistry-Undergraduate-Internship_R1608941) |
+| Purification Automation Intern | bristolmyerssquibb | Princeton - NJ - US |  | 2026-11-25 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Purification-Automation-Intern_R1608943) |
+| Summer Intern, Translational Medicine & Clinical Pharmacology – Pharmacometrics | bristolmyerssquibb | 2 Locations |  | 2026-11-25 | [Apply](https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/bms/job/Princeton---NJ---US/Summer-Intern--Translational-Medicine---Clinical-Pharmacology---Pharmacometrics_R1608944) |
 <!-- JOBS_TABLE_END -->
 
 <details>
