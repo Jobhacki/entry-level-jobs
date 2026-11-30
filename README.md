@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>28,112</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>27,455</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-30 00:19 UTC</sub>
+<sub>Snapshot 2026-11-30 04:18 UTC</sub>
 
 </div>
 
@@ -50,13 +50,16 @@ Looking for your first job or starting your career? This list is a fresh slice o
 
 ## Open jobs
 
-**28,112 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 00:19 UTC.** Apply links go to the employer's career page or hiring system.
+**27,455 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 04:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Marketing Analytics Undergraduate Summer Intern | centene | Remote-IL |  | 2026-11-30 | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808) |
+| Intern, Supply Chain Management (Co-op) | heron-power | Scotts Valley |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/heron-power/e13ac866-4623-47e9-8a84-d809fa9a4044) |
 | Practice Operations Intern - MCW Medical Group | mcw | Milwaukee, WI |  | 2026-11-30 | [Apply](https://mcw.wd503.myworkdayjobs.com/en-US/externalcareers/job/Milwaukee-WI/Practice-Operations-Intern---MCW-Medical-Group_JR104362) |
 | Intern - Clinical Bioinformatics | Labcorp | 2 Locations |  | 2026-11-30 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/USA---MA---Westborough---3400-Computer-Drive/Intern---Clinical-Bioinformatics_2638560) |
+| Apprentice Piercer (Full Time) | studsinc | 346-B King Street Charleston, SC 29401 |  | 2026-11-29 | [Apply](https://job-boards.greenhouse.io/studsinc/jobs/6273051004) |
 | Early Career Decision Spring 2027 - Lima | easyservice | Lima, OH |  | 2026-11-29 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Lima-OH/Early-Career-Decision-Spring-2027---Lima_R293992) |
 | Intern, XR Team (Winter/Spring 2027) | rivet | Bellevue, WA | $3,600/mo | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/rivet/79f78265-b0ef-4945-89be-82adbeb6ccdf) |
 | Strategic Operations Intern | clera | New York |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/Clera/68407d70-da9e-40fb-8cef-aef1555a19fb) |
@@ -98,10 +101,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Manager Trainee | jbhunt | York, PA - Susquehanna |  | 2026-11-27 | [Apply](https://jbhunt.wd501.myworkdayjobs.com/en-US/careers/job/York-PA---Susquehanna/Manager-Trainee_00653856) |
 | Business and Process Analyst (New or Recent Graduate Opportunity) - Immediate S... | bmo | Chicago, IL, USA |  | 2026-11-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity-----Immediate-Start-Date_R260031118) |
 | Environmental Science Intern | GHD | DALLAS, TX, United States |  | 2026-11-26 | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29579) |
-| Remote Data Entry Clerk - Part Time | usasurveyjob | Jackson, Mississippi |  | 2026-11-26 | [Apply](https://jobs.lever.co/usasurveyjob/daf629ec-def9-4101-9b32-a30584f9984b) |
-| Remote Data Entry Clerk - Part Time | usasurveyjob | Manchester, New Hampshire |  | 2026-11-26 | [Apply](https://jobs.lever.co/usasurveyjob/d8fed148-39a8-4a0f-ae60-f88163aed47c) |
-| Remote Data Entry Clerk - Part Time | usasurveyjob | Sunnyvale, California |  | 2026-11-26 | [Apply](https://jobs.lever.co/usasurveyjob/b79c2842-c3f9-489d-991f-66e261f3dbde) |
-| Intern, Global Programming | ADP employer 4ab5cf12 | Santa Monica, CA, US |  | 2026-11-26 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=4ab5cf12-22e4-443e-947d-24b517b6ad82&ccId=19000101_000001&jobId=600551&lang=en_US&source=CC2) |
 | AI Graduate (On-Site) | CameraMatics | Austin, United States |  | 2026-11-26 | [Apply](https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site) |
 | Graduate Civil/Geotechnical Engineer | slrconsulting | 4 Locations |  | 2026-11-26 | [Apply](https://slrconsulting.wd103.myworkdayjobs.com/en-US/slrcareers/job/Denver-Colorado-USA/Graduate-Civil-Geotechnical-Engineer_JR102839) |
 | GTS - Junior FSE - Control Systems | bakerhughes | AR-NEUQUEN-BENU MUSA 1154 |  | 2026-11-26 | [Apply](https://bakerhughes.wd5.myworkdayjobs.com/en-US/bakerhughes/job/AR-NEUQUEN-BENU-MUSA-1154/GTS---Junior-FSE---Control-Systems_R172960) |
@@ -176,9 +175,14 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Environmental Scientist - Entry Level | Handex Consulting & Remediation | Jackson, NJ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690090) |
 | Internship | Children's Hope Alliance | Statesville, NC |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4287487) |
 | Systems Administrator Intern | Quality Vision International Inc. | Rochester, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694546) |
+| Software Engineering Summer Intern | Best Egg | Wilmington, DE |  | 2026-11-25 | [Apply](https://jobs.lever.co/BestEgg/c29a9c21-d939-4a5a-82fd-4b1440d71392) |
+| Recovery Operations & Project Coordination Summer Intern | Best Egg | Wilmington, DE | $24/hr | 2026-11-25 | [Apply](https://jobs.lever.co/BestEgg/4fed5e43-6d54-474d-8786-f1030937c58e) |
+| Controls Summer Internship | Best Egg | Wilmington, DE | $24/hr | 2026-11-25 | [Apply](https://jobs.lever.co/BestEgg/553c146f-2954-40aa-aabe-c8c8befe90d0) |
 | Product Marketing MBA Intern (Contract) | heygen | Los Angeles, San Francisco |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/heygen/jobs/5309913007) |
 | Junior Copywriter | veterinaryemergencygroupst | VEG Headquarters, White Plains, NY |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6264656004?gh_jid=6264656004) |
 | Quality Intern | VeoliaEnvironnementSA | Minnetonka, MN, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163761609) |
+| Internship – Technical Product Management | QuEra Computing, Inc. | Boston, MA, USA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
+| Internship – Data Management | QuEra Computing, Inc. | Boston, MA, USA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
 | Summer 2027 Positioning Systems Internship | pacificfusion | San Leandro, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4522155009) |
 | Sales Trainee | RedBull | Louisville, KY, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163759609) |
 | Software Engineering Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272) |
@@ -201,10 +205,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | PREMIER IT Network Operation Center Internship | firstpremier | Sioux Falls, SD |  | 2026-11-25 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Network-Operation-Center-Internship_R-550-1) |
 | Junior DevSecOps Administrator | radiancetech | Huntsville, AL |  | 2026-11-25 | [Apply](https://radiancetech.wd12.myworkdayjobs.com/en-US/radiance_external/job/Huntsville-AL/Junior-DevSecOps-Administrator_HR102598) |
 | EHS Intern | cat | Tijuana, Baja California |  | 2026-11-25 | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/solarturbines/job/Tijuana-Baja-California/EHS-Intern_R0000405427) |
-| Safety Analysis Intern | xenergy | Rockville, MD |  | 2026-11-25 | [Apply](https://xenergy.wd5.myworkdayjobs.com/en-US/x-energyus/job/Rockville-MD/Safety-Analysis-Intern_R101472-1) |
-| TP ICAP 2027 Global Broking Summer Internship | tp | New York |  | 2026-11-25 | [Apply](https://tp.wd107.myworkdayjobs.com/en-US/tp-icap/job/New-York/TP-ICAP-2027-Global-Broking-Summer-Internship_R6091) |
-| UC&M Mechanic 1/C, 2/C Acceptable Apprentice | iberdrola | United States Of America, New York, Geneva |  | 2026-11-25 | [Apply](https://iberdrola.wd3.myworkdayjobs.com/en-US/iberdrola/job/United-States-Of-America-New-York-Geneva/UC-M-Mechanic-1-C--2-C-Acceptable-Apprentice_R-35575) |
-| Summer Intern - Controls Engineering | allegion | Indianapolis, IN - Tobey Dr |  | 2026-11-25 | [Apply](https://allegion.wd5.myworkdayjobs.com/en-US/careers/job/Indianapolis-IN---Tobey-Dr/Summer-Intern---Controls-Engineering_JR38425-1) |
 <!-- JOBS_TABLE_END -->
 
 <details>
