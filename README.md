@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>26,788</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>27,514</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-30 08:17 UTC</sub>
+<sub>Snapshot 2026-11-30 12:18 UTC</sub>
 
 </div>
 
@@ -50,26 +50,36 @@ Looking for your first job or starting your career? This list is a fresh slice o
 
 ## Open jobs
 
-**26,788 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 08:17 UTC.** Apply links go to the employer's career page or hiring system.
+**27,514 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 12:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Junior Sales Representative | D.R. Horton | Paragould, AR, US |  | 2026-11-30 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605869&lang=en) |
+| Junior Sales Representative | D.R. Horton | Montgomery, AL, US |  | 2026-11-30 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605909&lang=en) |
+| Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks | bmo | Chicago, IL, USA |  | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860) |
+| US Corporate Audit Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks | bmo | Chicago, IL, USA |  | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/privileged/job/Chicago-IL-USA/US-Corporate-Audit-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032862) |
+| Risk Analyst, Summer 2027 (Co-op/Internship) - 10 Weeks | bmo | Chicago, IL, USA |  | 2026-11-30 | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/privileged/job/Chicago-IL-USA/Risk-Analyst--Summer-2027--Co-op-Internship----10-Weeks_R260032864) |
+| Pharmacy Intern | CVS Health | 00918 - Connecticut CVS Pharmacy, L.L.C. |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/00918---Connecticut-CVS-Pharmacy-LLC/Pharmacy-Intern_R1117084) |
+| Pharmacy Intern | CVS Health | CA - Thousand Oaks |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/CA---Thousand-Oaks/Pharmacy-Intern_R1117082) |
+| Pharmacy Intern | CVS Health | PA - King Of Prussia |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/PA---King-Of-Prussia/Pharmacy-Intern_R1117080) |
+| Special Projects - Admin Intern | pediatricsplus | Conway, Arkansas, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/pediatricsplus/jobs/4731219006) |
+| Integrated Content & Communications Intern | lucidmotors | Amsterdam, NH |  | 2026-11-30 | [Apply](https://lucidmotors.com/careers/search/5306595007?gh_jid=5306595007) |
 | Caseworker Trainee | lancastercountypa | Children and Youth-150 North Queen Street, Lancaster, PA |  | 2026-11-30 | [Apply](https://lancastercountypa.wd12.myworkdayjobs.com/en-US/lanco/job/Children-and-Youth-150-North-Queen-Street-Lancaster-PA/Caseworker-Trainee_JR-2026-212) |
 | Registered Nurse New Graduate Medical Cardiac PCU | bannerhealth | BUMC Phoenix (1111 E McDowell Rd) |  | 2026-11-30 | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Registered-Nurse-New-Graduate-Medical-Cardiac-PCU_R4462224) |
 | Talent Team Intern | livenation | Charlotte, NC, USA |  | 2026-11-30 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/Charlotte-NC-USA/Talent-Team-Intern_JR-94515-1) |
 | VIP Nation Intern | livenation | Nashville, TN, USA |  | 2026-11-30 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/Nashville-TN-USA/VIP-Nation-Intern_JR-94499) |
 | Marketing Intern | livenation | Minneapolis, MN, USA |  | 2026-11-30 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/Minneapolis-MN-USA/Marketing-Intern_JR-94541-3) |
-| Data Science Leadership Development Program (DSLDP) Intern | Travelers | 2 Locations |  | 2026-11-30 | [Apply](https://travelers.wd5.myworkdayjobs.com/en-US/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1) |
-| Pharmacy Intern | CVS Health | FL - Niceville |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Niceville/Pharmacy-Intern_R1117024) |
-| Pharmacy Intern | CVS Health | NC - Charlotte |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NC---Charlotte/Pharmacy-Intern_R1117034) |
-| Pharmacy Intern | CVS Health | MN - Mankato |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/MN---Mankato/Pharmacy-Intern_R1117033) |
 | Marketing Analytics Undergraduate Summer Intern | centene | Remote-IL |  | 2026-11-30 | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808) |
 | Intern, Supply Chain Management (Co-op) | heron-power | Scotts Valley |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/heron-power/e13ac866-4623-47e9-8a84-d809fa9a4044) |
 | Practice Operations Intern - MCW Medical Group | mcw | Milwaukee, WI |  | 2026-11-30 | [Apply](https://mcw.wd503.myworkdayjobs.com/en-US/externalcareers/job/Milwaukee-WI/Practice-Operations-Intern---MCW-Medical-Group_JR104362) |
 | Intern - Clinical Bioinformatics | Labcorp | 2 Locations |  | 2026-11-30 | [Apply](https://labcorp.wd1.myworkdayjobs.com/en-US/External/job/USA---MA---Westborough---3400-Computer-Drive/Intern---Clinical-Bioinformatics_2638560) |
 | Apprentice Piercer (Full Time) | studsinc | 346-B King Street Charleston, SC 29401 |  | 2026-11-29 | [Apply](https://job-boards.greenhouse.io/studsinc/jobs/6273051004) |
 | Early Career Decision Spring 2027 - Lima | easyservice | Lima, OH |  | 2026-11-29 | [Apply](https://easyservice.wd5.myworkdayjobs.com/en-US/mercyhealthcareers/job/Lima-OH/Early-Career-Decision-Spring-2027---Lima_R293992) |
+| Work From Home - Benefits Team Supervisor Trainee | Aogarciaagency | Jackson, Wyoming |  | 2026-11-29 | [Apply](https://jobs.lever.co/aogarciaagency/c9367638-6abc-41f1-804d-a114d13076eb) |
+| Work From Home - Benefits Team Supervisor Trainee | Aogarciaagency | Springdale, Arkansas |  | 2026-11-29 | [Apply](https://jobs.lever.co/aogarciaagency/58cb4cbc-277d-4ad5-8481-e662d6d1f9da) |
+| Work From Home - Benefits Team Supervisor Trainee | Aogarciaagency | Columbus, Nebraska |  | 2026-11-29 | [Apply](https://jobs.lever.co/aogarciaagency/50140b57-0584-45a5-91d0-385bf9cce954) |
+| Remote Travel Booking Specialist (Entry-Level) | Aisle And Abroad | California | $40k-75k/yr | 2026-11-29 | [Apply](https://jobs.lever.co/aisle_and_abroad/bee14855-4973-4a7b-9606-f3c8b36ee86a) |
 | Intern, XR Team (Winter/Spring 2027) | rivet | Bellevue, WA | $3,600/mo | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/rivet/79f78265-b0ef-4945-89be-82adbeb6ccdf) |
 | Strategic Operations Intern | clera | New York |  | 2026-11-29 | [Apply](https://jobs.ashbyhq.com/Clera/68407d70-da9e-40fb-8cef-aef1555a19fb) |
 | Assistant Manager Trainee (7044 - Geiger Heights/Medical Lake) | Domino's | Spokane, WA, US |  | 2026-11-29 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164136414) |
@@ -109,7 +119,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Graduate General Management - US | Rotork1 | Houston, TX, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/Rotork1/744000164012180) |
 | Trainee - SCM | piramalpharma | Ennore, TN |  | 2026-11-27 | [Apply](https://piramalpharma.wd102.myworkdayjobs.com/en-US/piramal_external_careers/job/Ennore-TN/Trainee---SCM_R00005099) |
 | Manager Trainee | jbhunt | York, PA - Susquehanna |  | 2026-11-27 | [Apply](https://jbhunt.wd501.myworkdayjobs.com/en-US/careers/job/York-PA---Susquehanna/Manager-Trainee_00653856) |
-| Business and Process Analyst (New or Recent Graduate Opportunity) - Immediate S... | bmo | Chicago, IL, USA |  | 2026-11-27 | [Apply](https://bmo.wd3.myworkdayjobs.com/en-US/external/job/Chicago-IL-USA/Business-and-Process-Analyst--New-or-Recent-Graduate-Opportunity-----Immediate-Start-Date_R260031118) |
 | Environmental Science Intern | GHD | DALLAS, TX, United States |  | 2026-11-26 | [Apply](https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/29579) |
 | AI Graduate (On-Site) | CameraMatics | Austin, United States |  | 2026-11-26 | [Apply](https://cameramatics-1639649453.teamtailor.com/jobs/8799822-ai-graduate-on-site) |
 | Graduate Civil/Geotechnical Engineer | slrconsulting | 4 Locations |  | 2026-11-26 | [Apply](https://slrconsulting.wd103.myworkdayjobs.com/en-US/slrcareers/job/Denver-Colorado-USA/Graduate-Civil-Geotechnical-Engineer_JR102839) |
@@ -118,11 +127,8 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Instructional Designer Intern | lucidmotors | Amsterdam, NH |  | 2026-11-26 | [Apply](https://lucidmotors.com/careers/search/5306676007?gh_jid=5306676007) |
 | HEOR Intern | Intuitive | Sunnyvale, CA, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000163908429) |
 | Sales Strategy, Planning & Analytics Intern | lucidmotors | Amsterdam, NH |  | 2026-11-26 | [Apply](https://lucidmotors.com/careers/search/5306856007?gh_jid=5306856007) |
-| Salesforce Engineer Intern | lucidmotors | Amsterdam, NH |  | 2026-11-26 | [Apply](https://lucidmotors.com/careers/search/5306844007?gh_jid=5306844007) |
 | ENTRY LEVEL - Maintenance Engineer | BoydGaming | Mulvane, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/BoydGaming/3743990017106296) |
 | Junior Sales Representative | D.R. Horton | Overland Park, KS, US |  | 2026-11-26 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605844&lang=en) |
-| Junior Sales Representative | D.R. Horton | Temple, TX, US |  | 2026-11-26 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605893&lang=en) |
-| Junior Sales Representative | D.R. Horton | Albuquerque, NM, US |  | 2026-11-26 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605872&lang=en) |
 | Junior Public Health Nurse, Bureau of School Health | City of New York | Long Island City, NY, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103356) |
 | Junior Public Health Nurse, Bureau of School Health | City of New York | Long Island City, NY, US |  | 2026-11-26 | [Apply](https://jobs.smartrecruiters.com/CityOfNewYork/3743990017103616) |
 | Graduate Credit Analyst | wayflyer | Charlotte, North Carolina |  | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/wayflyer/39556af7-07f0-40ac-9d1b-ca141beace27) |
@@ -139,6 +145,8 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Student Co-op, Outpatient Rehabilitation (Winthrop Clinic) | bmc | Boston |  | 2026-11-26 | [Apply](https://bmc.wd1.myworkdayjobs.com/en-US/bmc/job/Boston/Student-Co-op--Outpatient-Rehabilitation--Winthrop-Clinic-_52309) |
 | Project Specialist I (Intern) - United States | cisco | RTP, North Carolina, US |  | 2026-11-26 | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Project-Specialist-I--Intern----United-States_2029711-1) |
 | HP SalesEDGE Rotational Internship Job Description | HP | Rio Rancho, New Mexico, United States of America |  | 2026-11-26 | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Rio-Rancho-New-Mexico-United-States-of-America/HP-SalesEDGE-Rotational-Internship-Job-Description_3169060) |
+| Electrical Apprentice I(Registered Apprenticeship program) Sycamore , VA | Cinterra | VA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694072) |
+| Data Entry Specialist | Cocoon House | Everett, WA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694710) |
 | Junior Referral Marketing Coordinator (Chicagoland) | Orthodontic Experts | Des Plaines, IL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694307) |
 | TEST HVAC Installer Apprentice | Albemarle Heating & Air | Charlottesville, VA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693965) |
 | Entry Level - Automation & Controls Engineer | Excel Engineering Inc | Mounds View, MN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694182) |
@@ -180,12 +188,15 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | News Intern - Spring 2027 | Sinclair | Johnstown, PA, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17686) |
 | Weather Intern | Sinclair | Charleston, SC, United States |  | 2026-11-25 | [Apply](https://edyy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2002/job/17614) |
 | Web Marketing Intern - Digital Experience Analytics | Texas Instruments | Dallas, TX, United States |  | 2026-11-25 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020507) |
+| 2027 Summer Internship - Frontline Marketing Intern | duetti | New York, NY |  | 2026-11-25 | [Apply](https://jobs.lever.co/duetti/aa8990f5-37e5-4ccf-bbfa-e18427c881b8) |
 | Environmental Scientist - Entry Level | Handex Consulting & Remediation | Jackson, NJ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690090) |
 | Internship | Children's Hope Alliance | Statesville, NC |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4287487) |
 | Systems Administrator Intern | Quality Vision International Inc. | Rochester, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694546) |
 | Product Marketing MBA Intern (Contract) | heygen | Los Angeles, San Francisco |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/heygen/jobs/5309913007) |
 | Junior Copywriter | veterinaryemergencygroupst | VEG Headquarters, White Plains, NY |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6264656004?gh_jid=6264656004) |
 | Quality Intern | VeoliaEnvironnementSA | Minnetonka, MN, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163761609) |
+| Internship – Technical Product Management | QuEra Computing, Inc. | Boston, MA, USA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
+| Internship – Data Management | QuEra Computing, Inc. | Boston, MA, USA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
 | Summer 2027 Positioning Systems Internship | pacificfusion | San Leandro, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4522155009) |
 | Sales Trainee | RedBull | Louisville, KY, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163759609) |
 | Software Engineering Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272) |
@@ -194,17 +205,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Software Engineer, Intern | ixllearning | San Mateo, CA |  | 2026-11-25 | [Apply](https://www.ixl.com/company/jobs?gh_jid=8963039002) |
 | New Grad - Physician Assistant (PA) - Urgent Care | convenientmd | Nashua, New Hampshire, United States |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5495012008) |
 | New Grad - Physician Assistant (PA) - Urgent Care | convenientmd | Ludlow, Massachusetts, United States |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5495016008) |
-| New Grad - Physician Assistant (PA) - Urgent Care | convenientmd | Agawam, Massachusetts, United States |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5494958008) |
-| Security Engineer Intern | Coinbase | Hybrid - New York, NY |  | 2026-11-25 | [Apply](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) |
-| 2027 Summer Intern - X-BAT Engineering Avionics - 5923 | Shield AI | Dallas, TX, US | $35-75/hr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286) |
-| Early Career Software Engineer, Developer Experience | Parallel | San Francisco | $150k-300k/yr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/parallel/8b4ff118-444c-425a-b33b-f38d8338d87c) |
-| Graphic Design Intern | AECOM | Chicago, IL, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000163758379) |
-| Graphic Design Intern | AECOM | New York City, NY, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000163758429) |
-| Graphic Design Intern | AECOM | Los Angeles, CA, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/AECOM2/744000163757360) |
-| Software Engineer - Intern | CodeRabbit | San Francisco | $50-55/hr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/coderabbit/c30ab34a-98f3-4c41-b4ba-179bdbab32c9) |
-| Software Engineer - New Grad | CodeRabbit | San Francisco | $170k-185k/yr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/coderabbit/50e51501-4421-496f-95ea-c793aed3bd51) |
-| Store Manager Trainee | Farmers Home Furniture | NEW TAZEWELL, TN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689529) |
-| Public Relations Intern | wwecorp | Las Vegas, NV - UFC Headquarters |  | 2026-11-25 | [Apply](https://wwecorp.wd5.myworkdayjobs.com/en-US/ufc/job/Las-Vegas-NV---UFC-Headquarters/Public-Relations-Intern_R0008945) |
 <!-- JOBS_TABLE_END -->
 
 <details>
