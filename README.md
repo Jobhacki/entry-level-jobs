@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>27,455</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>26,788</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-11-30</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-11-30 04:18 UTC</sub>
+<sub>Snapshot 2026-11-30 08:17 UTC</sub>
 
 </div>
 
@@ -50,11 +50,20 @@ Looking for your first job or starting your career? This list is a fresh slice o
 
 ## Open jobs
 
-**27,455 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 04:18 UTC.** Apply links go to the employer's career page or hiring system.
+**26,788 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-11-30 08:17 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Caseworker Trainee | lancastercountypa | Children and Youth-150 North Queen Street, Lancaster, PA |  | 2026-11-30 | [Apply](https://lancastercountypa.wd12.myworkdayjobs.com/en-US/lanco/job/Children-and-Youth-150-North-Queen-Street-Lancaster-PA/Caseworker-Trainee_JR-2026-212) |
+| Registered Nurse New Graduate Medical Cardiac PCU | bannerhealth | BUMC Phoenix (1111 E McDowell Rd) |  | 2026-11-30 | [Apply](https://bannerhealth.wd108.myworkdayjobs.com/en-US/careers/job/BUMC-Phoenix-1111-E-McDowell-Rd/Registered-Nurse-New-Graduate-Medical-Cardiac-PCU_R4462224) |
+| Talent Team Intern | livenation | Charlotte, NC, USA |  | 2026-11-30 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/Charlotte-NC-USA/Talent-Team-Intern_JR-94515-1) |
+| VIP Nation Intern | livenation | Nashville, TN, USA |  | 2026-11-30 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/Nashville-TN-USA/VIP-Nation-Intern_JR-94499) |
+| Marketing Intern | livenation | Minneapolis, MN, USA |  | 2026-11-30 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/Minneapolis-MN-USA/Marketing-Intern_JR-94541-3) |
+| Data Science Leadership Development Program (DSLDP) Intern | Travelers | 2 Locations |  | 2026-11-30 | [Apply](https://travelers.wd5.myworkdayjobs.com/en-US/External/job/CT---Hartford/Data-Science-Leadership-Development-Program--DSLDP--Intern_R-53886-1) |
+| Pharmacy Intern | CVS Health | FL - Niceville |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/FL---Niceville/Pharmacy-Intern_R1117024) |
+| Pharmacy Intern | CVS Health | NC - Charlotte |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/NC---Charlotte/Pharmacy-Intern_R1117034) |
+| Pharmacy Intern | CVS Health | MN - Mankato |  | 2026-11-30 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/MN---Mankato/Pharmacy-Intern_R1117033) |
 | Marketing Analytics Undergraduate Summer Intern | centene | Remote-IL |  | 2026-11-30 | [Apply](https://centene.wd5.myworkdayjobs.com/en-US/centene_external/job/Remote-IL/Marketing-Analytics-Undergraduate-Summer-Intern_1667808) |
 | Intern, Supply Chain Management (Co-op) | heron-power | Scotts Valley |  | 2026-11-30 | [Apply](https://jobs.ashbyhq.com/heron-power/e13ac866-4623-47e9-8a84-d809fa9a4044) |
 | Practice Operations Intern - MCW Medical Group | mcw | Milwaukee, WI |  | 2026-11-30 | [Apply](https://mcw.wd503.myworkdayjobs.com/en-US/externalcareers/job/Milwaukee-WI/Practice-Operations-Intern---MCW-Medical-Group_JR104362) |
@@ -77,7 +86,8 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Entry-Level House Cleaner / Weekdays - $21.50 - $27/hr | Alpine Maids | Denver, CO |  | 2026-11-28 | [Apply](https://alpine-maids.breezy.hr/p/ab7add7bebdf-entry-level-house-cleaner-weekdays-21-50-27-hr) |
 | Manager Trainee | towerloan | Poplar Bluff MO |  | 2026-11-28 | [Apply](https://towerloan.wd12.myworkdayjobs.com/en-US/tower_loan_careers/job/Poplar-Bluff-MO/Manager-Trainee_JR2457) |
 | Dental Assistant - Entry Level | aspendental | Gresham, Oregon |  | 2026-11-28 | [Apply](https://aspendental.wd1.myworkdayjobs.com/en-US/careers_aspen_dental/job/Gresham-Oregon/Dental-Assistant---Entry-Level_R2026-014617) |
-| Shift Supervisor Trainee | CVS Health | AL - Hoover |  | 2026-11-28 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/AL---Hoover/Shift-Supervisor-Trainee_R1115908-1) |
+| Engineering Intern | Toole Design Group LLC | Seattle, WA |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695838) |
+| Planning Intern | Toole Design Group LLC | Boston, MA |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695840) |
 | Warehouse Operator Trainee | Riverence Holdings LLC | BUHL, ID |  | 2026-11-27 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4695762) |
 | Entry Level Event Coordinator | AlphabeInsightInc | Atlanta, GA, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164091779) |
 | Entry Level Marketing Coordinator | AlphabeInsightInc | Houston, TX, US |  | 2026-11-27 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164091184) |
@@ -121,8 +131,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Supply Chain Engineer Internship - Summer 2027 | vital-lyfe | Los Angeles - Greater Area | $28-30/hr | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/0a604bb1-8230-45fa-8f65-5101e5774a8c) |
 | Marketing Intern - Summer 2027 | vital-lyfe | Los Angeles - Greater Area | $26-30/hr | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/vital-lyfe/a3cb1fe6-d67b-4742-a7c1-a416eb021003) |
 | Grad Intern - Global Medical Affairs Thoracic Oncology (Summer 2027) | amgen | United States - Remote |  | 2026-11-26 | [Apply](https://amgen.wd1.myworkdayjobs.com/en-US/careers/job/United-States---Remote/Grad-Intern---Global-Medical-Affairs-Thoracic-Oncology--Summer-2027-_R-261965) |
-| Insomniac Events - Paid Spring Music Group A&R Intern | livenation | Calabasas, CA, USA |  | 2026-11-26 | [Apply](https://livenation.wd503.myworkdayjobs.com/en-US/lnexternalsite/job/Calabasas-CA-USA/Insomniac-Events---Paid-Spring-Music-Group-A-R-Intern_JR-94557-3) |
-| Pharmacy Intern - Grad | CVS Health | DC - Washington |  | 2026-11-26 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/DC---Washington/Pharmacy-Intern---Grad_R1115407) |
 | Software Engineer, Core Systems (New Grad, 2027) | Scout AI | Sunnyvale, CA | $135k-190k/yr | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/scout-ai/7da1991b-f264-4465-8747-8cc5421a9897) |
 | AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027) | Scout AI | Sunnyvale, CA | $135k-190k/yr | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed) |
 | Marketing Intern, North America (B2B Events & Growth) | meshy | Bay Area Office |  | 2026-11-26 | [Apply](https://jobs.ashbyhq.com/meshy/0b471661-131a-4a91-9ae0-5a99bef62591) |
@@ -131,7 +139,7 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Student Co-op, Outpatient Rehabilitation (Winthrop Clinic) | bmc | Boston |  | 2026-11-26 | [Apply](https://bmc.wd1.myworkdayjobs.com/en-US/bmc/job/Boston/Student-Co-op--Outpatient-Rehabilitation--Winthrop-Clinic-_52309) |
 | Project Specialist I (Intern) - United States | cisco | RTP, North Carolina, US |  | 2026-11-26 | [Apply](https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/RTP-North-Carolina-US/Project-Specialist-I--Intern----United-States_2029711-1) |
 | HP SalesEDGE Rotational Internship Job Description | HP | Rio Rancho, New Mexico, United States of America |  | 2026-11-26 | [Apply](https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Rio-Rancho-New-Mexico-United-States-of-America/HP-SalesEDGE-Rotational-Internship-Job-Description_3169060) |
-| Pharmacy Intern - Grad | CVS Health | DE - Wilmington |  | 2026-11-26 | [Apply](https://cvshealth.wd1.myworkdayjobs.com/en-US/CVS_Health_Careers/job/DE---Wilmington/Pharmacy-Intern---Grad_R1115196) |
+| Junior Referral Marketing Coordinator (Chicagoland) | Orthodontic Experts | Des Plaines, IL |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694307) |
 | TEST HVAC Installer Apprentice | Albemarle Heating & Air | Charlottesville, VA |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693965) |
 | Entry Level - Automation & Controls Engineer | Excel Engineering Inc | Mounds View, MN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694182) |
 | Brand Launch & Preschool Expansion Intern | HEALTHY KIDS PROGRAMS | New Windsor, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4693213) |
@@ -175,14 +183,9 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Environmental Scientist - Entry Level | Handex Consulting & Remediation | Jackson, NJ |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690090) |
 | Internship | Children's Hope Alliance | Statesville, NC |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4287487) |
 | Systems Administrator Intern | Quality Vision International Inc. | Rochester, NY |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4694546) |
-| Software Engineering Summer Intern | Best Egg | Wilmington, DE |  | 2026-11-25 | [Apply](https://jobs.lever.co/BestEgg/c29a9c21-d939-4a5a-82fd-4b1440d71392) |
-| Recovery Operations & Project Coordination Summer Intern | Best Egg | Wilmington, DE | $24/hr | 2026-11-25 | [Apply](https://jobs.lever.co/BestEgg/4fed5e43-6d54-474d-8786-f1030937c58e) |
-| Controls Summer Internship | Best Egg | Wilmington, DE | $24/hr | 2026-11-25 | [Apply](https://jobs.lever.co/BestEgg/553c146f-2954-40aa-aabe-c8c8befe90d0) |
 | Product Marketing MBA Intern (Contract) | heygen | Los Angeles, San Francisco |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/heygen/jobs/5309913007) |
 | Junior Copywriter | veterinaryemergencygroupst | VEG Headquarters, White Plains, NY |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/veterinaryemergencygroupst/jobs/6264656004?gh_jid=6264656004) |
 | Quality Intern | VeoliaEnvironnementSA | Minnetonka, MN, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163761609) |
-| Internship – Technical Product Management | QuEra Computing, Inc. | Boston, MA, USA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) |
-| Internship – Data Management | QuEra Computing, Inc. | Boston, MA, USA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495029008) |
 | Summer 2027 Positioning Systems Internship | pacificfusion | San Leandro, CA |  | 2026-11-25 | [Apply](https://job-boards.greenhouse.io/pacificfusion/jobs/4522155009) |
 | Sales Trainee | RedBull | Louisville, KY, US |  | 2026-11-25 | [Apply](https://jobs.smartrecruiters.com/RedBull/744000163759609) |
 | Software Engineering Internship - Summer 2027 | opensesame | Remote |  | 2026-11-25 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272) |
@@ -202,9 +205,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Software Engineer - New Grad | CodeRabbit | San Francisco | $170k-185k/yr | 2026-11-25 | [Apply](https://jobs.ashbyhq.com/coderabbit/50e51501-4421-496f-95ea-c793aed3bd51) |
 | Store Manager Trainee | Farmers Home Furniture | NEW TAZEWELL, TN |  | 2026-11-25 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4689529) |
 | Public Relations Intern | wwecorp | Las Vegas, NV - UFC Headquarters |  | 2026-11-25 | [Apply](https://wwecorp.wd5.myworkdayjobs.com/en-US/ufc/job/Las-Vegas-NV---UFC-Headquarters/Public-Relations-Intern_R0008945) |
-| PREMIER IT Network Operation Center Internship | firstpremier | Sioux Falls, SD |  | 2026-11-25 | [Apply](https://firstpremier.wd503.myworkdayjobs.com/en-US/premier_careers/job/Sioux-Falls-SD/PREMIER-IT-Network-Operation-Center-Internship_R-550-1) |
-| Junior DevSecOps Administrator | radiancetech | Huntsville, AL |  | 2026-11-25 | [Apply](https://radiancetech.wd12.myworkdayjobs.com/en-US/radiance_external/job/Huntsville-AL/Junior-DevSecOps-Administrator_HR102598) |
-| EHS Intern | cat | Tijuana, Baja California |  | 2026-11-25 | [Apply](https://cat.wd5.myworkdayjobs.com/en-US/solarturbines/job/Tijuana-Baja-California/EHS-Intern_R0000405427) |
 <!-- JOBS_TABLE_END -->
 
 <details>
