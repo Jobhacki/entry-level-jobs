@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>18,369</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>20,654</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 04:18 UTC</sub>
+<sub>Snapshot 2026-12-02 08:18 UTC</sub>
 
 </div>
 
@@ -50,11 +50,15 @@ Looking for your first job or starting your career? This list is a fresh slice o
 
 ## Open jobs
 
-**18,369 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 04:18 UTC.** Apply links go to the employer's career page or hiring system.
+**20,654 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 08:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
+| Internship | Family Promise of West Michigan | Grand Rapids, MI, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2beaa71c-b4ca-4093-af0e-62c471fec577&ccId=19000101_000001&jobId=556135&lang=en_US&source=CC2) |
+| Junior Marketing Coordinator | AlphabeInsightInc | Boston, MA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164727199) |
+| Entry Level Communications Assistant | AlphabeInsightInc | Boston, MA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164726420) |
+| Entry Level Production Assistant | AlphabeInsightInc | Boston, MA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164728829) |
 | Medical Imaging Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668289) |
 | Embedded Software Engineering Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668489) |
 | Clinical Development Engineering Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668609) |
@@ -62,10 +66,11 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017174936) |
 | 2027 AIMS BioARD Intern | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017174976) |
 | Civil Engineering Internship | KPFFConsultingEngineers | Seattle, WA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017173946) |
+| Summer Intern, Human Capital | The Port Authority of NY & NJ | New York, NY, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/panynj/job/oxcaBfwe) |
+| Entry-Level Production Associate | Whirlwind Steel Buildings Inc | Houston, TX |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4702602) |
+| 2027 Summer Internship - Engineer in NC | Costa Farms - Come Grow With Us! | Leicester, NC |  | 2026-12-01 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4690210) |
+| Entry-Level Mobile Diesel Mechanic/Technician (2144) | Kooner Fleet Management Solutions | Atlanta, Georgia, US |  | 2026-12-01 | [Apply](https://apply.workable.com/j/CA6AAF776A) |
 | Entry Level Production Operator - Compressed Shifts | nLIGHT | Vancouver, WA, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nlight/job/otbaBfw9) |
-| Operations Assistant \*Entry Level\* | ADP employer 1dc6e17f | Ypsilanti, MI, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1dc6e17f-23c6-4f48-9d2a-417f80fdbbf1&ccId=19000101_000001&jobId=468313&lang=en_US&source=CC2) |
-| Scientific Research Intern | Bioagilytix | Boston, MA | $20/hr | 2026-12-01 | [Apply](https://jobs.lever.co/bioagilytix/b4b50775-e027-48c5-8f4a-1a82e283ae47) |
-| Scientific Research Intern | Bioagilytix | San Diego, CA | $20/hr | 2026-12-01 | [Apply](https://jobs.lever.co/bioagilytix/15cf94be-093e-49a6-ad47-e5aea261829e) |
 | Intern, AI Storage Systems Engineering | samsungsemiconductor | San Jose, California, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) |
 | Intern, Vascular Cell Biology (BS) | calicolabs | South San Francisco, CA |  | 2026-12-01 | [Apply](https://www.calicolabs.com/careers/?gh_jid=8967933002) |
 | Intern, Targeted Delivery (MS or PhD) | calicolabs | South San Francisco, CA |  | 2026-12-01 | [Apply](https://www.calicolabs.com/careers/?gh_jid=8967958002) |
@@ -144,7 +149,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Structural Engineering Intern | CoffmanEngineersInc | Honolulu, HI, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/CoffmanEngineersInc/744000164636980) |
 | Intern (IT) - SF | networkright | San Francisco Office | $20/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/networkright/0411bbba-ff94-4f2d-b442-7124ca5ff3e6) |
 | 2027 Optical Engineer Intern | Anduril Industries | Boulder, Colorado, United States; Waltham, Massachusetts, United Stat... |  | 2026-12-01 | [Apply](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) |
-| Trainee Leader | AlphabeInsightInc | Dayton, OH, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164638474) |
 | Jr Accountant LATAM | alphalion | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/alphalion/jobs/5497722008) |
 | Legal Intern, General Counsel | Airbnb | United States |  | 2026-12-01 | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | Sales Trainee | 3dayblindssales | York, PA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/3dayblindssales/jobs/8221277003) |
@@ -176,15 +180,15 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | EHS Specialist Intern | Fortive | Keene, NH, United States |  | 2026-12-01 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11174) |
 | Contracts Management Intern | Fortive | Everett, WA, United States |  | 2026-12-01 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/10915) |
 | Service Engineer Intern | Fortive | Everett, WA, United States |  | 2026-12-01 | [Apply](https://ejta.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/11064) |
+| Product Marketing Intern, Private Markets Data | Syntax | New York City |  | 2026-12-01 | [Apply](https://jobs.lever.co/syntax/f530148a-9d6c-4638-88e6-496a37202e7e) |
+| Product Marketing Intern, Indices and Syntax Direct | Syntax | New York City |  | 2026-12-01 | [Apply](https://jobs.lever.co/syntax/ef96708d-142c-47d0-9d8f-645d933cb149) |
 | Florida Panthers 2027 Summer Internship Program | thefloridapanthers | Sunrise, FL 33323 |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/thefloridapanthers/jobs/4732838006) |
 | Legal Intern, Tax | Airbnb | United States |  | 2026-12-01 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | Assistant Manager(08641) -11200 E. Dr. Martin Luther King Jr. Blvd. | Domino's | Seffner, FL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164438991) |
 | General Manager(08641)-11200 E. Dr. Martin Luther King Jr. Blvd | Domino's | Seffner, FL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164440445) |
-| Entry Level Marketing Specialist | AlphabeInsightInc | Austin, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164447688) |
-| Entry Level Project Coordinator | AlphabeInsightInc | Columbus, OH, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164455049) |
 | Registered Behavior Technician (RBT) - BCBA Trainee / Student Analyst | alpacahealth | Commerce City, CO | $20-30/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/alpacahealth/463413e7-2db1-42d8-9d53-7f4c748201d1) |
-| Entry-Level Sales Development Representative | Huzzle | Fort Lauderdale, Florida, US |  | 2026-11-30 | [Apply](https://apply.workable.com/j/9186DB7694) |
-| Customer Service Representative - Entry-Level B2B Sales | Huzzle | Fort Lauderdale, Florida, US |  | 2026-11-30 | [Apply](https://apply.workable.com/j/1DD2ACEE29) |
+| Baseball Operations Trainee | Capitol Broadcasting Company | Durham, NC, US |  | 2026-11-30 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=290e1fc8-a28d-477b-b05d-146069c94791&ccId=19000101_000001&jobId=954131&lang=en_US&source=CC2) |
+| Architecture Intern | LaBella Associates | Latham, New York, US |  | 2026-11-30 | [Apply](https://apply.workable.com/j/8CFA3E6838) |
 | Data Analytics Product Management, Emerging Talent Intern (Summer) | Metropolitan Transportation Authority | New York, NY, USA |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/metropolitantransportationauthority/job/ooS8AfwI) |
 | IP Prosecution Assistant / Junior IP Prosecution Specialist | HRL & Epiarx | Washington, DC |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696053) |
 | Stage hiver 2027- Environnement / 2027 Winter Internship - Environment (Mirabel... | Textron | Quebec, CA, US |  | 2026-11-30 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346496&lang=en) |
@@ -201,10 +205,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Engineering Intern | Worthington Enterprises | West Warwick, RI, United States |  | 2026-11-30 | [Apply](https://fa-eygo-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/43479) |
 | Engineering Intern Summer 2027 | Howmet Aerospace | Rochester, NY, United States |  | 2026-11-30 | [Apply](https://fa-exty-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/120658) |
 | Intern - Pipeline Technician (Sublette, KS) | Berkshire Hathaway Energy | Kismet, KS, United States |  | 2026-11-30 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006139) |
-| Intern - Pipeline Technician (Midlands, TX) | Berkshire Hathaway Energy | Midland, TX, United States |  | 2026-11-30 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006058) |
-| Line Mechanic - May accept apprentice | Berkshire Hathaway Energy | Adel, IA, United States |  | 2026-11-30 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006022) |
-| Data Science Intern | SCOR | Charlotte, North Carolina, United States |  | 2026-11-30 | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5393) |
-| Civil Engineering Intern - Summer 2027 | WSP | Irvine, CA, United States |  | 2026-11-30 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96186) |
 <!-- JOBS_TABLE_END -->
 
 <details>
