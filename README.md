@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>18,037</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>18,369</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-02</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-02 00:18 UTC</sub>
+<sub>Snapshot 2026-12-02 04:18 UTC</sub>
 
 </div>
 
@@ -50,19 +50,28 @@ Looking for your first job or starting your career? This list is a fresh slice o
 
 ## Open jobs
 
-**18,037 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 00:18 UTC.** Apply links go to the employer's career page or hiring system.
+**18,369 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-02 04:18 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Downstream Fuels Intern | API | Washington, DC, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a24f36f-f740-4396-81f5-7319e3dee147&ccId=19000101_000001&jobId=673138&lang=en_US&source=CC2) |
-| Financial Planning & Analysis Intern | API | Washington, DC, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a24f36f-f740-4396-81f5-7319e3dee147&ccId=19000101_000001&jobId=673140&lang=en_US&source=CC2) |
-| Individual Certification Programs Intern | API | Washington, DC, US |  | 2026-12-02 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1a24f36f-f740-4396-81f5-7319e3dee147&ccId=19000101_000001&jobId=673096&lang=en_US&source=CC2) |
-| Data Scientist Intern | swib | Madison Wisconsin |  | 2026-12-02 | [Apply](https://swib.wd12.myworkdayjobs.com/en-US/ext/job/Madison-Wisconsin/Data-Scientist-Intern_R-001331) |
+| Medical Imaging Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668289) |
+| Embedded Software Engineering Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668489) |
+| Clinical Development Engineering Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164668609) |
+| Entry Level Manager (08213) | Domino's | San Antonio, TX, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164684682) |
+| 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017174936) |
+| 2027 AIMS BioARD Intern | AbbVie | North Chicago, IL, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017174976) |
 | Civil Engineering Internship | KPFFConsultingEngineers | Seattle, WA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017173946) |
+| Entry Level Production Operator - Compressed Shifts | nLIGHT | Vancouver, WA, United States |  | 2026-12-01 | [Apply](https://jobs.jobvite.com/nlight/job/otbaBfw9) |
+| Operations Assistant \*Entry Level\* | ADP employer 1dc6e17f | Ypsilanti, MI, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=1dc6e17f-23c6-4f48-9d2a-417f80fdbbf1&ccId=19000101_000001&jobId=468313&lang=en_US&source=CC2) |
+| Scientific Research Intern | Bioagilytix | Boston, MA | $20/hr | 2026-12-01 | [Apply](https://jobs.lever.co/bioagilytix/b4b50775-e027-48c5-8f4a-1a82e283ae47) |
+| Scientific Research Intern | Bioagilytix | San Diego, CA | $20/hr | 2026-12-01 | [Apply](https://jobs.lever.co/bioagilytix/15cf94be-093e-49a6-ad47-e5aea261829e) |
+| Intern, AI Storage Systems Engineering | samsungsemiconductor | San Jose, California, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8221383003) |
+| Intern, Vascular Cell Biology (BS) | calicolabs | South San Francisco, CA |  | 2026-12-01 | [Apply](https://www.calicolabs.com/careers/?gh_jid=8967933002) |
+| Intern, Targeted Delivery (MS or PhD) | calicolabs | South San Francisco, CA |  | 2026-12-01 | [Apply](https://www.calicolabs.com/careers/?gh_jid=8967958002) |
+| Intern, Structure-Based Drug Discovery (BS) | calicolabs | South San Francisco, CA |  | 2026-12-01 | [Apply](https://www.calicolabs.com/careers/?gh_jid=8967947002) |
+| Legal Intern, Privacy | Airbnb | United States |  | 2026-12-01 | [Apply](https://careers.airbnb.com/positions/8431495?gh_jid=8431495) |
 | Industrial Engineer (Entry Level) | Hankook Tire | Clarksville, TN |  | 2026-12-01 | [Apply](https://careers-hankooktire.breezy.hr/p/2d8cb31cb38d-industrial-engineer-entry-level) |
-| Long-term Care Applications Processor (Data Entry) | ATA | Barre, VT, Barre, VT, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=16dacedb-7a98-4245-99e5-71caf71992fa&ccId=19000101_000001&jobId=600598&lang=en_US&source=CC2) |
-| Data Entry Operator | ATA | Waterbury, VT, US |  | 2026-12-01 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=16dacedb-7a98-4245-99e5-71caf71992fa&ccId=19000101_000001&jobId=600606&lang=en_US&source=CC2) |
 | Occupational Therapist - New Grad | wovencare | Colorado Springs, Colorado, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/wovencare/jobs/5498274008) |
 | Fire Sprinkler Fitter Trainee | vscfiresecurityinc | Memphis, Tennessee, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5498283008) |
 | Entry-level Attorney (Criminal Defense) | unitedfirm | Phoenix, AZ |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/unitedfirm/jobs/8967674002) |
@@ -88,7 +97,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Junior Data Engineer - Databricks | Resultant | Indianapolis, IN, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Resultant/744000164646320) |
 | Technologist Extender - Interventional Radiology (Entry Level) | Munson Healthcare | Traverse City, Michigan, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/MunsonHealthcare1/3743990017168336) |
 | Structural Engineering Entry-Level | KPFFConsultingEngineers | San Diego, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/KPFFConsultingEngineers/3743990017173886) |
-| Product Analytics & Data Science Intern | Intuitive | Sunnyvale, CA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Intuitive/744000164650119) |
 | Entry Level Scientist- Viral Clearance | Eurofins | Lancaster, PA, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164645753) |
 | Software Engineer, Agent Harnessing (New Grad, 2027) | Scout AI | Sunnyvale, CA | $135k-190k/yr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/scout-ai/1646dcb9-ed6d-468f-a2a6-c088fe92e48e) |
 | Junior Brand Designer | phantom | Remote-US |  | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/phantom/e9b7f265-ea29-40f9-91df-f38950d64526) |
@@ -117,6 +125,7 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Tax Intern - Summer 2027 | RR Donnelley | Chicago, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/RRDonnelley/744000164601602) |
 | Supply Chain Intern | hut8 | Miami, FL |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/hut8/jobs/5497653008) |
 | QGenda Technical Engineer - New Grad | Hearst | Atlanta, GA, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/hearst/jobs/4517400009) |
+| Tech Trainee 1 | hawthornemachineryco | Waipahu, Hawaii |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/hawthornemachineryco/jobs/5494217008) |
 | Junior Authentication Specialist | GOAT Group | Easton, Pennsylvania, United States |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/goatgroup/jobs/4759570005) |
 | Registered Nurse-New Grad IMCU Full Time Nights Sign On Bonus Eligible | Northwestern Memorial Healthcare | Lake Forest, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/NorthwesternMedicine/744000164620919) |
 | 2027 Data Center Finance Intern - NYC | galaxydigitalservices | New York |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6275578004) |
@@ -139,7 +148,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Jr Accountant LATAM | alphalion | Remote |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/alphalion/jobs/5497722008) |
 | Legal Intern, General Counsel | Airbnb | United States |  | 2026-12-01 | [Apply](https://careers.airbnb.com/positions/8431597?gh_jid=8431597) |
 | Sales Trainee | 3dayblindssales | York, PA |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/3dayblindssales/jobs/8221277003) |
-| Client Service Management Trainee Program | rsli | 4 Locations |  | 2026-12-01 | [Apply](https://rsli.wd503.myworkdayjobs.com/en-US/rslijobs/job/Addison-TX/Client-Service-Management-Trainee-Program_R6994) |
 | Junior Software Engineer | sparksoftcorporation | Columbia, Maryland - Hybrid |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sparksoftcorporation/jobs/5310840007) |
 | Summer 2027 Sony Music Nashville Media Internship, Nashville, TN - Onsite | sonymusicentertainment | United States, Tennessee, Nashville |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966028002) |
 | Summer 2027 Sony Music Nashville Marketing & Digital Internship, Nashville, TN... | sonymusicentertainment | United States, Tennessee, Nashville |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/sonymusicentertainment/jobs/8966020002) |
@@ -156,8 +164,8 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Legal Intern - Summer 2027 | INFICON2 | East Syracuse, NY, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/INFICON2/744000164557470) |
 | Intern, Transportation | Egis Group | Indianapolis, IN, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/EgisGroup/744000164561510) |
 | New Grad Physical Therapist | bayada | Alexandria, VA 22301 / 38.821209515 / -77.057442955 |  | 2026-12-01 | [Apply](https://jobs.bayada.com/en/jobs?gh_jid=8966960002) |
+| Data Platform Engineer Intern - Summer 2027 | bandwidth | Raleigh, NC |  | 2026-12-01 | [Apply](https://job-boards.greenhouse.io/bandwidth/jobs/8432223) |
 | 2027 BioCMC (Chemistry, Manufacturing, and Control) Developability Intern | AbbVie | North Chicago, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017154430) |
-| 2027 AIMS BioARD Intern | AbbVie | North Chicago, IL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AbbVie/3743990017155756) |
 | Summer 2027: Finance Intern | Amplify | Remote - United States | $25-35/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/amplify/57fd7a69-c4d7-49c1-83e8-27414ab7f853) |
 | Junior Sales Representative - Dothan | D.R. Horton | Montgomery, AL, US |  | 2026-12-01 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605908&lang=en) |
 | Junior Sales Representative - Auburn | D.R. Horton | Montgomery, AL, US |  | 2026-12-01 | [Apply](https://drhorton.taleo.net/careersection/2/jobdetail.ftl?job=2605907&lang=en) |
@@ -172,10 +180,11 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Legal Intern, Tax | Airbnb | United States |  | 2026-12-01 | [Apply](https://careers.airbnb.com/positions/8360382?gh_jid=8360382) |
 | Assistant Manager(08641) -11200 E. Dr. Martin Luther King Jr. Blvd. | Domino's | Seffner, FL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164438991) |
 | General Manager(08641)-11200 E. Dr. Martin Luther King Jr. Blvd | Domino's | Seffner, FL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164440445) |
-| Customer Service Rep(08641) -11200 E. Dr. Martin Luther King Jr. Blvd. | Domino's | Seffner, FL, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/Dominos/744000164439663) |
 | Entry Level Marketing Specialist | AlphabeInsightInc | Austin, TX, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164447688) |
 | Entry Level Project Coordinator | AlphabeInsightInc | Columbus, OH, US |  | 2026-12-01 | [Apply](https://jobs.smartrecruiters.com/AlphabeInsightInc/744000164455049) |
 | Registered Behavior Technician (RBT) - BCBA Trainee / Student Analyst | alpacahealth | Commerce City, CO | $20-30/hr | 2026-12-01 | [Apply](https://jobs.ashbyhq.com/alpacahealth/463413e7-2db1-42d8-9d53-7f4c748201d1) |
+| Entry-Level Sales Development Representative | Huzzle | Fort Lauderdale, Florida, US |  | 2026-11-30 | [Apply](https://apply.workable.com/j/9186DB7694) |
+| Customer Service Representative - Entry-Level B2B Sales | Huzzle | Fort Lauderdale, Florida, US |  | 2026-11-30 | [Apply](https://apply.workable.com/j/1DD2ACEE29) |
 | Data Analytics Product Management, Emerging Talent Intern (Summer) | Metropolitan Transportation Authority | New York, NY, USA |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/metropolitantransportationauthority/job/ooS8AfwI) |
 | IP Prosecution Assistant / Junior IP Prosecution Specialist | HRL & Epiarx | Washington, DC |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696053) |
 | Stage hiver 2027- Environnement / 2027 Winter Internship - Environment (Mirabel... | Textron | Quebec, CA, US |  | 2026-11-30 | [Apply](https://textron.taleo.net/careersection/textron/jobdetail.ftl?job=346496&lang=en) |
@@ -196,15 +205,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Line Mechanic - May accept apprentice | Berkshire Hathaway Energy | Adel, IA, United States |  | 2026-11-30 | [Apply](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/10006022) |
 | Data Science Intern | SCOR | Charlotte, North Carolina, United States |  | 2026-11-30 | [Apply](https://fa-errt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/5393) |
 | Civil Engineering Intern - Summer 2027 | WSP | Irvine, CA, United States |  | 2026-11-30 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/96186) |
-| Assistant Manager Trainee | Sherwin-Williams | Kennewick, WA, United States |  | 2026-11-30 | [Apply](https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/2630130) |
-| Systems Engineering Intern - Edge AI | Texas Instruments | Dallas, TX, United States |  | 2026-11-30 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016332) |
-| Plant Process Engineer Intern | Pella Corporation | Murray, KY, United States |  | 2026-11-30 | [Apply](https://ebgj.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/254368) |
-| Sales Trainee | Tilson Homes | Melissa, TX |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4696562) |
-| Intern - Position Control Team (Immediate Opening) | IDEA Public Schools | WESLACO, TEXAS, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/ideapublicschools-english/job/ojX7AfwH) |
-| Construction Internship Summer 2027 | Hoar | Nashville, TN, United States |  | 2026-11-30 | [Apply](https://jobs.jobvite.com/hoar/job/o9L9Bfwo) |
-| Admissions Response Center Graduate Assistant | Northwest Nazarene University Inc | Nampa, ID |  | 2026-11-30 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698312) |
-| Software Engineer Intern - Summer 2027 | Uber Freight | Chicago, IL 60607, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5476043008) |
-| Sales Development Rep Intern (Summer 2027) | Uber Freight | Chicago, IL 60607, United States |  | 2026-11-30 | [Apply](https://job-boards.greenhouse.io/uberfreight/jobs/5443920008) |
 <!-- JOBS_TABLE_END -->
 
 <details>
