@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>21,216</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>20,692</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-04 04:19 UTC</sub>
+<sub>Snapshot 2026-12-04 08:19 UTC</sub>
 
 </div>
 
@@ -50,37 +50,42 @@ Looking for your first job or starting your career? This list is a fresh slice o
 
 ## Open jobs
 
-**21,216 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 04:19 UTC.** Apply links go to the employer's career page or hiring system.
+**20,692 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 08:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Science & Software Development Intern | ADP employer ed4b889e | Falls Church, VA, US |  | 2026-12-04 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&ccId=19000101_000001&jobId=586110&lang=en_US&source=CC2) |
-| Legislative Intern | bcidaho | Boise - Jefferson |  | 2026-12-04 | [Apply](https://bcidaho.wd5.myworkdayjobs.com/en-US/bci/job/Boise---Jefferson/Legislative-Intern_R3500) |
-| Intern to Intern Conversion – Business Functions (All) (Summer 2026 Intern Prog... | boeing | 30 Locations |  | 2026-12-04 | [Apply](https://boeing.wd1.myworkdayjobs.com/en-US/intern/job/USA---Everett-WA/Intern-to-Intern-Conversion---Business-Functions--All---Summer-2026-Intern-Program-_JR2026516329) |
+| Junior to Mid Construction Project Manager | mgac | Washington, DC |  | 2026-12-04 | [Apply](https://job-boards.greenhouse.io/mgac/jobs/4534037009) |
 | Assemblies Engineering intern | VeoliaEnvironnementSA | Minnetonka, MN, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165159339) |
 | Manufacturing Software Engineer Intern | VeoliaEnvironnementSA | Boulder, CO, US |  | 2026-12-04 | [Apply](https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229) |
-| Robotics Intern, Research Transfer and Operations | Tri | Los Altos, CA |  | 2026-12-04 | [Apply](https://jobs.lever.co/tri/16ca9377-715c-44e2-a0de-494e3d2bb5a3) |
-| Automated Driving Advanced Development Intern, Pre-training and Interpretability | Tri | Los Altos, CA |  | 2026-12-04 | [Apply](https://jobs.lever.co/tri/435ea809-bafe-4fa8-99ae-f8b9668f3374) |
 | Robotics Systems Engineering Intern - Spring 2027 | sunday | Redwood City, CA | $35/hr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50) |
 | Product Strategy Intern | regent | North Kingstown, Rhode Island, USA |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/REGENT/0b323eda-0f0e-4e8f-bb02-d576f319c3b1) |
 | Communications Intern | crusoe | San Francisco, CA - US |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Crusoe/a236e2b1-3dc9-4e0a-a616-64cf2cc5af7d) |
 | Product Marketing Intern | crusoe | Bellevue, WA - US |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Crusoe/182e0687-8f00-4930-8650-fe17b0b4f075) |
 | Digital Design Intern | crusoe | San Francisco, CA - US |  | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Crusoe/904d72f0-abf2-4c83-9819-8deb52f9c8a8) |
 | Nuclear Engineering Intern (MS/PhD) - Summer 2027 | antares | Los Angeles | $45-48/hr | 2026-12-04 | [Apply](https://jobs.ashbyhq.com/Antares/749bf6f3-b376-4a5c-84d6-949691d194f8) |
+| LCM Install Trainee | Lely North American Inc. | Monroe, WI |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4708175) |
+| (Entry Level) Marketing Analyst/Coordinator 3 - D2C eCommerce Marketing and Pro... | JND | Plano, TX |  | 2026-12-03 | [Apply](https://jnd-inc.breezy.hr/p/9627a6a50b00-entry-level-marketing-analyst-coordinator-3-d2c-ecommerce-marketing-and-project-coordination-home-appliance-18632-1) |
+| (Entry Level) Korean Bilingual Financial Analyst 1 - Monthly Forecasting, Closi... | JND | Plano, TX |  | 2026-12-03 | [Apply](https://jnd-inc.breezy.hr/p/9e377e908c26-entry-level-korean-bilingual-financial-analyst-1-monthly-forecasting-closing-p-l-analysis-18631-1) |
+| 2027 Summer Day Camp Photographer/Social Media Intern, Camp Grossman | JCC Greater Boston | Dover, Massachusetts, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/77FA274252) |
+| Entry-Level Sales Development Representative - B2B | Huzzle | Fort Lauderdale, Florida, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/2E7A036206) |
+| Customer Service Representative - B2B Sales Entry-Level | Huzzle | Fort Lauderdale, Florida, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/8BC50B7FA5) |
+| 2027 Summer Internship - Employee Experience | duetti | New York, NY |  | 2026-12-03 | [Apply](https://jobs.lever.co/duetti/c678aa97-2b20-4fcd-9baa-7fb7d8836426) |
+| Guidance, Navigation and Control (GNC) Engineering Intern | Starfish Space | Tukwila, Washington |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/0ec96f1b-710f-4109-b08a-028defb755fe) |
+| Satellite Systems Engineering Intern | Starfish Space | Tukwila, Washington |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/d91ac652-3fc0-4aa2-8ea2-0b92b7ef1a8d) |
+| Mechanical Engineering Intern | Starfish Space | Tukwila, Washington |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/starfish-space-inc/9b4ba138-abe7-44a4-90e9-50fab227bd9d) |
+| Project Management Office Intern | esrtreit | New York, New York, United States | $22.5/hr | 2026-12-03 | [Apply](https://jobs.lever.co/esrtreit/f9b99c09-6bca-4e54-9033-30ca7dfd47c7) |
+| Hardware Intern – Electrical / Embedded Systems | CHIRP Robotics | Torrance, CA | $30k-60k/yr | 2026-12-03 | [Apply](https://jobs.lever.co/chirprobotics/28bb278a-a1f9-4a90-899c-d46c13feff09) |
 | Retail Management Trainee - 2458 | Money Mizer | Columbus, GA, United States |  | 2026-12-03 | [Apply](https://jobs.jobvite.com/firstcash-holdings-inc/job/oxUVAfwG) |
 | Grants Project Intern | Newport County Community Mental Health Center | MIDDLETOWN, RI |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4408485) |
 | Woodwind Instrument Repair Apprentice - Full-Time | Menchey Music Service Inc | Hanover, PA |  | 2026-12-03 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4709093) |
-| Allstate Technology Solutions Internship - Summer 2027 | allstate | USA - IL (Remote) |  | 2026-12-03 | [Apply](https://allstate.wd5.myworkdayjobs.com/en-US/sourcing_event/job/USA---IL-Remote/Allstate-Technology-Solutions-Internship---Summer-2027_R36378) |
-| 2027 OneFinance Executive Talent Program MBA Internship | allstate | Chicago River Point |  | 2026-12-03 | [Apply](https://allstate.wd5.myworkdayjobs.com/en-US/sourcing_event/job/Chicago-River-Point/XMLNAME-2027-OneFinance-Executive-Talent-Program-MBA-Internship_R37110) |
 | Client Enablement Intern | supportingstrategies1 | United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/supportingstrategies1/jobs/4669193006) |
-| Apprentice Tree Climber- Monster Tree Service of N. Charlotte | whymonster | Huntersville, North Carolina |  | 2026-12-03 | [Apply](https://jobs.lever.co/whymonster/8f0fdcca-9eef-4d73-8e97-3761210b7b9a) |
 | Curation Internship - Summer 2027 | opensesame | Remote |  | 2026-12-03 | [Apply](https://boards.greenhouse.io/opensesame/jobs/8444587?gh_jid=8444587) |
-| Robotics Intern, Tactile Sensing | Tri | Cambridge, MA |  | 2026-12-03 | [Apply](https://jobs.lever.co/tri/11f5b186-4016-43b8-b180-12ec70f95149) |
 | Junior Data Analyst – Latin America | enveritas | Global - Remote Work |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/enveritas/jobs/5498672008) |
 | Technical Writer/ Editor, Jr. | comptechcomputertechnologies | Warner Robins, GA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501936008) |
 | Technical Order Manager, Jr. | comptechcomputertechnologies | Warner Robins, GA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501894008) |
 | Technical Illustrator, Jr. | comptechcomputertechnologies | Warner Robins, GA |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/comptechcomputertechnologies/jobs/5501923008) |
+| Service Desk Logistics Intern | ww | United States - New York |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/ww/jobs/5498869008) |
 | Marketing Operations Intern | unisonhomeownershipinvestors | Omaha, Nebraska, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/unisonhomeownershipinvestors/jobs/8971766002) |
 | Payer Relations Intern | tactilemedical | Minneapolis, Minnesota |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009) |
 | Market Access Intern | tactilemedical | Minneapolis, Minnesota |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532968009) |
@@ -176,6 +181,9 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Graphic Design & Social Media Intern (Intern) | anpublishing1 | New York, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/anpublishing1/744000164947809) |
 | Insurance Sales Trainee | farmersd40 | Aaron Budnick Agency - Laingsburg | $55k-85k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/farmersd40/1ad7b129-3cf8-49cd-bfb7-274890d7fb26) |
 | Registered Behavior Technician (RBT) - BCBA Trainee / Student Analyst | alpacahealth | Fort Worth, TX | $20-30/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/alpacahealth/a67c50ff-a8c0-4552-b211-8d73b645af80) |
+| Data Entry Assistant | Semmes Murphey Clinic | Memphis, TN |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4671578) |
+| Construction - Apprentice Installer | Jacuzzi Group | Phoenix, Arizona, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/4D7A49BAEF) |
+| 4848 Intern- Product Design | Innovaccer Analytics | San Francisco, California, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/6397F9D7BF) |
 | Retail Store Management Trainee - 2317 | Cash America Pawn | San Antonio, TX, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/firstcash-holdings-inc/job/oXlaBfwN) |
 | Store Manager Trainee | Farmers Home Furniture | TIFTON, GA |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4706082) |
 | Sales Representative-Entry Level | Bisco Industries | Overland Park, KS, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/biscoindustries/job/oyIaBfwL) |
@@ -197,14 +205,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Junior Deputy Construction Manager | WSP | Houston, TX, United States |  | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100519) |
 | Electrical Engineering (Substation) Intern - Spring/Summer 2027 | WSP | Hailey, ID, United States |  | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100502) |
 | Electrical Engineering (Substation) Intern - Summer 2027 | WSP | Hailey, ID, United States |  | 2026-12-02 | [Apply](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100501) |
-| Water Wastewater Group Intern - Engineer | Sundt | Denton, TX, United States |  | 2026-12-02 | [Apply](https://eewl.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/12026) |
-| IT Data Services Co-Op | Boston Properties | Boston, MA, United States |  | 2026-12-02 | [Apply](https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_5001/job/26192) |
-| Systems Engineering Intern -MEMS | Texas Instruments | Dallas, TX, United States |  | 2026-12-02 | [Apply](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25016337) |
-| Summer 2027 Corporate Internship | Tradeweb | New York, NY, United States |  | 2026-12-02 | [Apply](https://ecnf.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/301909) |
-| Bridge Engineering Intern, Summer 2027 | Michael Baker International | Baltimore, MD, United States |  | 2026-12-02 | [Apply](https://ebxs.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2/job/310254) |
-| Construction Management Intern | Arcadis | Los Angeles, CA, United States |  | 2026-12-02 | [Apply](https://ebcs.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/46376) |
-| Entry-Level Quality Engineer - 1st Shift | TURBOCAM International | Barrington, NH, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/turbocam/job/obEaBfwk) |
-| Revenue Operations Internship (Winter 2027) - Chicago | Teamtailor | Chicago, United States |  | 2026-12-02 | [Apply](https://career.teamtailor.com/jobs/8833785-revenue-operations-internship-winter-2027-chicago) |
 <!-- JOBS_TABLE_END -->
 
 <details>
