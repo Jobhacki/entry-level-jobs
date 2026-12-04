@@ -1,6 +1,6 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-entry-level-jobs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-entry-level-jobs-light.svg"><img alt="Entry-level jobs: JobHacki job list, last updated on Dec 3, 2026" src="assets/dist/hero-entry-level-jobs-dark.svg" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/hero-entry-level-jobs-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/hero-entry-level-jobs-light.svg"><img alt="Entry-level jobs: JobHacki job list, last updated on Dec 4, 2026" src="assets/dist/hero-entry-level-jobs-dark.svg" width="100%"></picture>
 
 <a href="#open-jobs"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dist/btn-primary-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/dist/btn-primary-light.svg"><img alt="See the jobs" src="assets/dist/btn-primary-dark.svg" width="340"></picture></a>
 
@@ -18,9 +18,9 @@
 
 <div align="center">
 
-<table><tr><td align="center" valign="top"><h3>20,683</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-03</h3><sub>newest posting date</sub></td></tr></table>
+<table><tr><td align="center" valign="top"><h3>20,553</h3><sub>open entry-level jobs in this list (latest refresh)</sub></td><td align="center" valign="top"><h3>150</h3><sub>freshest rows shown below</sub></td><td align="center" valign="top"><h3>2026-12-04</h3><sub>newest posting date</sub></td></tr></table>
 
-<sub>Snapshot 2026-12-03 20:18 UTC</sub>
+<sub>Snapshot 2026-12-04 00:19 UTC</sub>
 
 </div>
 
@@ -28,7 +28,7 @@
 
 **Hi, I'm Sophia, JobHacki's AI assistant. Pick a list, inspect a role, and follow its employer link.**
 
-Looking for your first job or starting your career? This list is a fresh slice of entry level jobs taken from employers' own hiring systems, last updated on Dec 3, 2026.
+Looking for your first job or starting your career? This list is a fresh slice of entry level jobs taken from employers' own hiring systems, last updated on Dec 4, 2026.
 
 [Back to all 12 lists](https://github.com/Jobhacki/jobs)
 
@@ -50,20 +50,35 @@ Looking for your first job or starting your career? This list is a fresh slice o
 
 ## Open jobs
 
-**20,683 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-03 20:18 UTC.** Apply links go to the employer's career page or hiring system.
+**20,553 open entry-level jobs seen in the latest refresh.** The table shows the freshest 150. **Last updated: 2026-12-04 00:19 UTC.** Apply links go to the employer's career page or hiring system.
 
 <!-- JOBS_TABLE_START -->
 | Role | Employer | Location | Pay | Posted | Apply |
 |---|---|---|---|---|---|
-| Junior LCAM | ADP employer bfdb1d19 | Winter Garden, FL, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=bfdb1d19-7d01-47ca-9498-f5c855c8302a&ccId=19000101_000001&jobId=969201&lang=en_US&source=CC2) |
-| Administrative Assistant, Graduate Student | Page | Richmond, VA, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=be274061-0ec3-4842-99e1-78c183f80855&ccId=19000101_000001&jobId=943827&lang=en_US&source=CC2) |
-| Fire Protection Pre-Apprentice | Dave Jones LLC | Milwaukee, Wisconsin, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/90AF54DE72) |
-| Work From Home - Benefits Team Supervisor Trainee | Aogarciaagency | Elsmere, Delaware |  | 2026-12-03 | [Apply](https://jobs.lever.co/aogarciaagency/c981cab7-784c-42ce-8762-6840b98095aa) |
-| Work From Home - Benefits Team Supervisor Trainee | Aogarciaagency | Deming, New Mexico |  | 2026-12-03 | [Apply](https://jobs.lever.co/aogarciaagency/6d9bceb1-aa6f-4558-8910-9b8ea68e9dce) |
-| Remote - Client Relations Manager Trainee | Aogarciaagency | Orlando, Florida |  | 2026-12-03 | [Apply](https://jobs.lever.co/aogarciaagency/96dc585a-d9a6-472a-a0e4-5c06aa4c7d37) |
-| Entry Level Civil Engineer - Water / Wastewater Engineering | Amtengineering | Herndon, Virginia |  | 2026-12-03 | [Apply](https://jobs.lever.co/amtengineering/97ac2ade-f01e-485a-b553-b38355e9b580) |
-| Entry Level Civil Engineer - Water / Wastewater Engineering | Amtengineering | Rockville, Maryland |  | 2026-12-03 | [Apply](https://jobs.lever.co/amtengineering/6cbc498e-d993-41c0-a06a-5524f726bbc9) |
-| Entry Level Civil Engineer - Water / Wastewater Engineering | Amtengineering | Towson, Maryland |  | 2026-12-03 | [Apply](https://jobs.lever.co/amtengineering/540203be-cfd9-4d85-8b62-b8d5e5517c98) |
+| 2027 Tax Intern | Hawkins Ash CPAs | Green Bay, WI, US |  | 2026-12-04 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d3104eb7-6509-40e7-83fe-af9bb66e089c&ccId=19000101_000001&jobId=530427&lang=en_US&source=CC2) |
+| Event Operations Intern | Speedway Motorsports | Las Vegas, NV, US |  | 2026-12-03 | [Apply](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=d180c324-e784-463d-a355-61b3275338b9&ccId=19000101_000001&jobId=555815&lang=en_US&source=CC2) |
+| Investment banking intern / venture capital intern summer 2027 | First Analysis | Chicago, Illinois, US |  | 2026-12-03 | [Apply](https://apply.workable.com/j/E00CB4D5A0) |
+| Service Desk Logistics Intern | ww | United States - New York |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/ww/jobs/5498869008) |
+| Marketing Operations Intern | unisonhomeownershipinvestors | Omaha, Nebraska, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/unisonhomeownershipinvestors/jobs/8971766002) |
+| Payer Relations Intern | tactilemedical | Minneapolis, Minnesota |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4533061009) |
+| Market Access Intern | tactilemedical | Minneapolis, Minnesota |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4532968009) |
+| Summer 2027 Intern - Global Supply Chain & Procurement | Western Digital | San Jose, CA, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/WesternDigital/744000165141479) |
+| Presuit Secretary (Entry Level) | morganmorganjobsapplynow | Fort Lauderdale, Florida, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6280001004) |
+| Presuit Secretary (Entry Level) | morganmorganjobsapplynow | Fort Myers, Florida, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6279995004) |
+| Presuit Secretary (Entry Level) | morganmorganjobsapplynow | Miami, Florida, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/morganmorganjobsapplynow/jobs/6280003004) |
+| Software Engineer Intern - 2027 Summer | sonatype | Atlanta, GA - Hybrid |  | 2026-12-03 | [Apply](https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb) |
+| Technical Summer Internship - Electrical Engineering & Applied Computing | metron | Portland, OR |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/metron/jobs/5316213007) |
+| Electrician Apprentice | loenbro | Glenrock, WY |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/loenbro/jobs/4515549009) |
+| Operator Trainee, MPR | SGS | Alvin, TX, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SGS/744000165140989) |
+| Management Trainee (Jersey City) | SIXT | Jersey City, NJ, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/SIXT/744000165137996) |
+| Restaurant Manager - Trainee | Pilot Company | Florence, SC, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/PilotCompany/744000165122301) |
+| Recovery Coach / Entry-Level Mental Health Aide | crestwoodcareers | San Luis Obispo, California, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/crestwoodcareers/jobs/8223822003) |
+| Intern, Office of Hillary R. Clinton | clintonfoundation | New York, New York |  | 2026-12-03 | [Apply](https://www.clintonfoundation.org/careers/apply/?gh_jid=8221691003) |
+| Entry Support Mechanic | BEUMERGroup1 | Denver, CO, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/BEUMERGroup1/744000165132798) |
+| Supply Chain Intern | maticrobots | Menlo Park, CA |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/MaticRobots/8b54e0f3-caf5-4ee7-a26a-25c5aa290eb0) |
+| Manager Trainee | farmersd40 | Aaron Budnick Agency - Owosso | $55k-75k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/farmersd40/2c43c705-425e-4db9-b76d-55dff8e2246a) |
+| Customer Support Team Member (New Grad) | cardless | Remote (USA) |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/cardless/306e823d-4645-49b9-87c8-fedb1938857f) |
+| Construction Management Internship (Spring & Summer 2027) | american-housing | Austin |  | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/american-housing/400c5fb1-bfa7-48b5-b127-3a73661ae102) |
 | Fire Sprinkler Fitter Trainee | vscfiresecurityinc | Austin, Texas, United States |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5500229008) |
 | Supply Chain Intern | tactilemedical | New Brighton, Minnesota |  | 2026-12-03 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4523825009) |
 | Junior Sous Chef (Concessions, Full-Time) | sphereentertainment | Las Vegas, NV |  | 2026-12-03 | [Apply](https://www.sphereentertainmentco.com/job/5312345007?gh_jid=5312345007) |
@@ -140,8 +155,7 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Graphic Design & Social Media Intern (Intern) | anpublishing1 | New York, NY, US |  | 2026-12-03 | [Apply](https://jobs.smartrecruiters.com/anpublishing1/744000164947809) |
 | Insurance Sales Trainee | farmersd40 | Aaron Budnick Agency - Laingsburg | $55k-85k/yr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/farmersd40/1ad7b129-3cf8-49cd-bfb7-274890d7fb26) |
 | Registered Behavior Technician (RBT) - BCBA Trainee / Student Analyst | alpacahealth | Fort Worth, TX | $20-30/hr | 2026-12-03 | [Apply](https://jobs.ashbyhq.com/alpacahealth/a67c50ff-a8c0-4552-b211-8d73b645af80) |
-| Junior Partnership Officer-540121 | Delaware Nation Industries | Washington, District of Columbia, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/6A8FB3D13F) |
-| Data Scientist (Entry Level) - LLMs for Fraud Detection | DataVisor | Mountain View, California, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/26662D53C4) |
+| Apprentice Commercial Electrician - Austin, TX | Enterprise Electrical | Austin, Texas, US |  | 2026-12-02 | [Apply](https://apply.workable.com/j/3BD9B89123) |
 | Sales Representative-Entry Level | Bisco Industries | Overland Park, KS, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/biscoindustries/job/oyIaBfwL) |
 | Sales Representative - Entry Level | Bisco Industries | North Charleston, SC, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/biscoindustries/job/oGJaBfwU) |
 | Intern, Bioanalytical Sciences | BioMarin Pharmaceutical Inc. | San Rafael, CA, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/biomarin/job/o8g8AfwQ) |
@@ -175,19 +189,9 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | Intern, Product Management | workato | Palo Alto, California |  | 2026-12-02 | [Apply](https://www.workato.com/careers?gh_jid=8968192002#open-roles) |
 | ECC Design Engineering Intern | skhynixmemorysolutionsamericainc | San Jose |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4531669009) |
 | Software Engineer Intern, Summer 2027 | gofundme | Remote |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/gofundme/jobs/8380406) |
-| Recruiting Intern | disher | Zeeland, MI |  | 2026-12-02 | [Apply](https://jobs.lever.co/disher/135d2dc0-82e8-4361-80b4-3868be25f7cf) |
-| Jr.Social Media Manager | digitalmediamanagement | United States | $16.83-24.04/hr | 2026-12-02 | [Apply](https://jobs.lever.co/digitalmediamanagement/9d824dbc-b8e1-4bd9-9578-54a234eaf69f) |
-| Jr Social Media Manager | digitalmediamanagement | United States | $16.83-24.04/hr | 2026-12-02 | [Apply](https://jobs.lever.co/digitalmediamanagement/e95b5f68-b283-4214-9f79-85196461c2d2) |
-| Jr - Social Media Manager | digitalmediamanagement | United States | $16.83-24.04/hr | 2026-12-02 | [Apply](https://jobs.lever.co/digitalmediamanagement/456b4a79-4494-4845-9323-1ed2a5705582) |
-| Front End Engineering Team Intern | diamondfoundry | Bay Area, California | $35-45/hr | 2026-12-02 | [Apply](https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85) |
-| Spring 2027 Research Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/66e687c3-3d1b-4164-bf48-0c6a69c80b98) |
-| Spring 2027 Digital Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/c7264d81-a636-41a6-8822-2fdbf1738ecf) |
-| Spring 2027 Compliance Internship | dga | Washington, DC |  | 2026-12-02 | [Apply](https://jobs.lever.co/dga/7a7dffa8-4641-4344-b22e-0720310c9dcb) |
 | Entry Level Commercial Roofer | Tecta New England | Brockton, MA, United States |  | 2026-12-02 | [Apply](https://jobs.jobvite.com/tecta/job/o7xaBfw9) |
 | Production Planning & Manufacturing Intern | DeSHAZO LLC | Azle, TX |  | 2026-12-02 | [Apply](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4697651) |
 | Fire Sprinkler Fitter Trainee | vscfiresecurityinc | Charleston, South Carolina, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/vscfiresecurityinc/jobs/5499500008) |
-| Quality Engineer Intern | tactilemedical | New Brighton, Minnesota |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4522789009) |
-| Industrial Engineer Intern | tactilemedical | New Brighton, Minnesota |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/tactilemedical/jobs/4523831009) |
 | Product Design Internship | Esri | Redlands, CA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/studentprogram/jobs/5313525007) |
 | 2027 Summer Intern, AI Wireless Research | samsungresearchamericainternship | Berkeley Heights, New Jersey, United States |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8969975002) |
 | Software Engineering Intern | Podium | Lehi, Utah |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/podium81/jobs/8396524) |
@@ -201,10 +205,6 @@ Looking for your first job or starting your career? This list is a fresh slice o
 | 2nd shift Entry Level Associate Scientist | Eurofins | Lancaster, PA, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164891684) |
 | Sample Coordinator - Data Entry Specialist | Eurofins | Madison, WI, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/Eurofins/744000164893939) |
 | Product Marketing Intern - AI & Automation | eulerity | New York, NY |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/eulerity/jobs/4733509006) |
-| 2027 June Co-op - Electrical Engineering, Hardware Test - 6382 | Shield AI | Seattle, WA, US | $35-65/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/shield/0f594320-1dba-406e-93c9-97c8396297ef) |
-| Data Engineering Intern - AI & Analytics (May/June - December 2027) | rivianvw.tech | Palo Alto, California | $40-51/hr | 2026-12-02 | [Apply](https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c) |
-| Pharmacy Intern, Part-Time/ Onsite- Pittsburgh, Robinson Township | blinkhealth | Pittsburgh, PA |  | 2026-12-02 | [Apply](https://job-boards.greenhouse.io/blinkhealth/jobs/8969789002) |
-| Jr. Sous Chef - Limelight Aspen | AspenSkiingCompany | Aspen, CO, US |  | 2026-12-02 | [Apply](https://jobs.smartrecruiters.com/AspenSkiingCompany/744000164897294) |
 <!-- JOBS_TABLE_END -->
 
 <details>
